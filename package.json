@@ -1,0 +1,36 @@
+{
+  "name": "@tp-org-<YOUR_ORG_SCOPE_ID>/calculator",
+  "version": "1.0.0",
+  "description": "A simple calculator MCP server for testing private registry",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "calculator": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "toolplex",
+    "calculator",
+    "math"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "private": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
