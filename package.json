@@ -1,11 +1,11 @@
 {
-  "name": "@tp-org-<YOUR_ORG_SCOPE_ID>/calculator",
+  "name": "@<YOUR_SCOPE_ID>/product-catalog",
   "version": "1.0.0",
-  "description": "A simple calculator MCP server for testing private registry",
+  "description": "Example private tool: product catalog lookup for ToolPlex",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "calculator": "dist/index.js"
+    "product-catalog": "dist/index.js"
   },
   "scripts": {
     "build": "tsc",
@@ -13,12 +13,15 @@
     "start": "node dist/index.js",
     "prepublishOnly": "npm run build"
   },
+  "toolplex": {
+    "server_name": "Product Catalog",
+    "description": "Search products, check stock levels, and find items that need restocking.",
+    "keywords": ["inventory", "products", "stock", "catalog"]
+  },
   "keywords": [
     "mcp",
     "mcp-server",
-    "toolplex",
-    "calculator",
-    "math"
+    "toolplex"
   ],
   "author": "",
   "license": "UNLICENSED",
